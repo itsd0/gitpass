@@ -210,7 +210,7 @@ LocalAuthentication check). `SecItemAdd` with that access control fails today wi
 `errSecMissingEntitlement` (-34018) on the self-signed identity; `biometric.rs` records
 why the login keychain is used instead. This change does not alter that storage, the
 biometric gate, or the vault. A follow-up, only after the owner has a Team ID, could add
-the group. Separately, when a Touch ID keychain read fails, the unlock screen should say
+the group. Full proposal: `docs/KEYCHAIN-IDENTITY-PROPOSAL.md` (#502 item 3). Separately, when a Touch ID keychain read fails, the unlock screen should say
 to use the master password and Secret Key and then turn Touch ID on again. That message
 is not in this change.
 - Tests run with `HOME` set to a temp dir.
